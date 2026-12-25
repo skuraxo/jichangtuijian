@@ -1,9 +1,12 @@
 # 2026 最新机场推荐 | Clash / v2ray 性价比、稳定机场梯子评价
 
-
-日常更新不多，**但每一条都是自己长期实测过的!** <br>
+日常更新不多, **但每一条都是自己长期实测过的!** <br>
 另外本项目长期收集和测评优质Clash机场，可以点个Star随时查看更新
-
+<p>
+  <a href="https://t.me/jichangtz">
+    <img src="https://img.shields.io/badge/Telegram-Group-blue?logo=telegram">
+  </a>
+</p> 💥TG频道 / 防失联 / 不定期更新💥
 
 ## 纯净 IP 补充（电商/AI/高要求场景）
 需要静态住宅 IP 或动态短效 IP → [**《点此查看》**](https://share.cliproxy.com/share/f57m8w8j2)<br>
